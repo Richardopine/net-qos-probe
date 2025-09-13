@@ -1,0 +1,17 @@
+# Net-QoS-Probe Default Configuration
+# Command line arguments will override these values
+
+# Server configuration
+server:
+  host: "0.0.0.0"
+  port: 8080
+  proto: "udp"  # udp or tcp
+
+# Client configuration
+client:
+  server: "127.0.0.1"  # Server address to connect to
+  port: 8080
+  proto: "udp"  # udp or tcp
+  duration: 30  # Test duration in seconds
+  packet-size: 64  # Packet size in bytes
+  rate-pps: 100  # Packets per second
